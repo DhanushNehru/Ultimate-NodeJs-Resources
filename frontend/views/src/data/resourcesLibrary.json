@@ -266,6 +266,14 @@
         "type": "Repository",
         "description": "npm-distributed Node.js CLI that orchestrates coding agents with typed task, validation, merge, and release-readiness boundaries in dedicated git worktrees.",
         "tags": ["tooling", "cli", "open-source"]
+      },
+      {
+        "id": "nacha-ach-file-generator-cli",
+        "name": "nacha-ach-file-generator-cli",
+        "url": "https://github.com/hanzili/nacha-ach-file-generator-cli",
+        "type": "Repository",
+        "description": "Zero-dependency, 100% offline Node.js CLI and ESM library for strict 94-byte NACHA (.ach) file generation, byte-offset validation, ABA Mod-10 checksums, and ACH return code lookup.",
+        "tags": ["cli", "fintech", "open-source"]
       }
     ]
   },

@@ -106,6 +106,7 @@ Please see [CONTRIBUTING](https://github.com/DhanushNehru/Ultimate-NodeJs-Resour
 - [Docker NodeJs](https://github.com/nodejs/docker-node)
 - [NodeJs Best Practices](https://github.com/goldbergyoni/nodebestpractices)
 - [YYLO CLI](https://github.com/yylo-dev/yylo)
+- [nacha-ach-file-generator-cli](https://github.com/hanzili/nacha-ach-file-generator-cli) - Zero-dependency, 100% offline Node.js CLI and ESM library for strict 94-byte NACHA (.ach) file generation, byte-offset validation, ABA Mod-10 checksums, and ACH return code lookup.
 
 ## NodeJs IDEs
 - [Aptana](http://www.aptana.com/)
